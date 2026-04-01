@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;  /* bleu clair pour le fond */
+    color: #004d00;             /* vert foncé pour le texte */
+    margin: 20px;
+}
+
+h1, h2 {
+    color: #0066cc;             /* bleu pour les titres */
+}
+
+nav a {
+    text-decoration: none;
+    color: #008000;             /* vert pour les liens */
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #0000cc;             /* bleu quand on passe la souris */
+}
+
+img {
+    border: 2px solid #004d00;  /* bordure verte sur les images */
+    margin: 10px 0;
+    max-width: 100%;
+}
+
+p {
+    line-height: 1.5;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #0066cc;  /* bleu pour la ligne */
+}
